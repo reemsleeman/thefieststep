@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The first step</title>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+   <!-- header section-->
+   <header>
+        <a href="#home" class="logo">The first <span style="color: #CCCCCC">step</span></a>
+        <div class='bx bx-menu' id="menu-icon"></div> 
+        <ul class="navbar">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#coaches">Coaches</a></li>
+            <li><a href="#pricing_plan">Pricing</a></li>
+            <li><a href="#reviwe">Reviews</a></li>
+        </ul>
+        <div class="top-btn">
+            <a href="#home" class="nav-btn">Join Us</a>
+        </div>
+    </header>
+
+   <!-- home section-->
+   <section class="home" id="home">
+        <div class="home-content">
+            <h3></h3>
+            <h1>Strength and fitness</h1>
+            <h3><span class="multiple">Bodybuilding</span></h3>
+            <p>Regular exercise at the gym improves health</p>
+            <p>Your Body Your future</p>
+            <a href="#" class="btn">Join Us</a>
+        </div>
+        <div class="video-c">
+            <video src="imagegym/htmlvido.mp4" autoplay loop muted playsinline></video>
+            <h3>Healthy is wealth</h3>
+        </div>
+    </section>
+
+    <!-- services section-->
+    <section class="services" id="services">
+        <h2 class="heading">Our <span>Services</span></h2>
+        <div class="services-content">
+            <div class="row">
+                <div><img src="imagegym/hdbackdam.jpg" class="imag-box" alt="">
+                    <h4>Physical Fitness</h4>
+                </div>
+                <div><img src="imagegym/boxing3.jpg" class="imag-box" alt="">
+                    <h4>Boxing</h4>
+                </div>
+                <div><img src="imagegym/yoga2.jpg" class="imag-box" alt="">
+                    <h4>Yoga</h4>
+                </div>
+                <div><img src="imagegym/gym2.jpg"class="imag-box" alt="">
+                    <h4>Weight Lifting</h4>
+                </div>
+                <div><img src="imagegym/trx.jpg"class="imag-box" alt="">
+                    <h4>TRX</h4>
+                </div>
+                <div><img src="imagegym/swimming1.jpg"class="imag-box" alt="">
+                    <h4>Swimming</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- about us section-->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="imagegym/cardio.jpg"class="imag-box" alt="">
+        </div>
+        <div class="about-content">
+            <h2 class="heading">Why<span style="color:#CCCCCC;"> Choose</span> Us?</h2>
+            <p>Join us to achieve your health and fitness goals in a motivating environment supported by professional trainers.</p>
+            <p>We offer personalized training programs tailored to your fitness level. In our club, you will find modern equipment and a fun atmosphere that makes working out an enjoyable and beneficial experience.</p>
+            <p>Register now and enjoy the support of our coaching team and services that ensure your sustainable success in health.</p>
+            <p>"A healthy mind in a healthy body"</p>
+            <a href="#" class="btn">Book Free Class</a>
+        </div>
+    </section>
+
+    <!-- coaches section-->
+    <section class="coaches" id="coaches">
+        <h2 class="heading">Meet Our <span>Professional Coaches</span></h2>
+        <p class="section-subtitle">Certified trainers with years of experience to guide your fitness journey</p>
+        
+        <div class="coaches-container">
+            <div class="coach-card">
+                <div class="coach-img">
+                    <img src="imagegym/coach1.jpg" alt="Coach John">
+                    <div class="coach-social">
+                        <a href="#"><i class='bx bxl-instagram'></i></a>
+                        <a href="#"><i class='bx bxl-linkedin'></i></a>
+                    </div>
+                </div>
+                <div class="coach-info">
+                    <h3>John Smith</h3>
+                    <p class="specialization">Strength & Conditioning Coach</p>
+                    <p class="experience">10+ years experience</p>
+                    <ul class="certifications">
+                        <li><i class='bx bx-check'></i> NASM Certified</li>
+                        <li><i class='bx bx-check'></i> CrossFit Level 2</li>
+                        <li><i class='bx bx-check'></i> Nutrition Specialist</li>
+                    </ul>
+                    <p class="bio">Specializes in weight loss and muscle building programs with proven results.</p>
+                </div>
+            </div>
+
+            <div class="coach-card">
+                <div class="coach-img">
+                    <img src="imagegym/coach2.png" alt="Coach Sarah">
+                    <div class="coach-social">
+                        <a href="#"><i class='bx bxl-instagram'></i></a>
+                        <a href="#"><i class='bx bxl-linkedin'></i></a>
+                    </div>
+                </div>
+                <div class="coach-info">
+                    <h3>Sarah Johnson</h3>
+                    <p class="specialization">Yoga & Pilates Instructor</p>
+                    <p class="experience">8+ years experience</p>
+                    <ul class="certifications">
+                        <li><i class='bx bx-check'></i> RYT 500 Certified</li>
+                        <li><i class='bx bx-check'></i> Pilates Instructor</li>
+                        <li><i class='bx bx-check'></i> Meditation Coach</li>
+                    </ul>
+                    <p class="bio">Expert in mind-body connection and holistic wellness approaches.</p>
+                </div>
+            </div>
+
+            <div class="coach-card">
+                <div class="coach-img">
+                    <img src="imagegym/coach3.png" alt="Coach Mike">
+                    <div class="coach-social">
+                        <a href="#"><i class='bx bxl-instagram'></i></a>
+                        <a href="#"><i class='bx bxl-linkedin'></i></a>
+                    </div>
+                </div>
+                <div class="coach-info">
+                    <h3>Mike Rodriguez</h3>
+                    <p class="specialization">Boxing & MMA Trainer</p>
+                    <p class="experience">12+ years experience</p>
+                    <ul class="certifications">
+                        <li><i class='bx bx-check'></i> Professional Boxing Coach</li>
+                        <li><i class='bx bx-check'></i> MMA Conditioning Specialist</li>
+                        <li><i class='bx bx-check'></i> Sports Nutritionist</li>
+                    </ul>
+                    <p class="bio">Former professional fighter specializing in combat sports training.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="book-session-section">
+            <h3>Book a Personal Training Session</h3>
+            <form class="booking-form">
+                <select name="coach" required>
+                    <option value="">Select Coach</option>
+                    <option value="john">John Smith</option>
+                    <option value="sarah">Sarah Johnson</option>
+                    <option value="mike">Mike Rodriguez</option>
+                </select>
+                <input type="date" name="date" required>
+                <input type="time" name="time" required>
+                <button type="submit" class="btn">Book Now</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- pricing section-->
+    <section class="pricing_plan" id="pricing_plan">
+        <h2 class="heading">Our<span>Plans</span></h2>
+        <div class="plans-content">
+            <div class="box">
+                <h3>BASIC</h3>
+                <h2><span>$100/Month</span></h2>
+                <ul>
+                    <li>Smart Workout Plan</li>
+                    <li>At Home Workout</li>
+                </ul>
+                <a href="#">
+                    Join Now
+                    <i class='bx bx-arrow-right'></i> 
+                </a>
+            </div>
+            <div class="box">
+                <h3>PRO</h3>
+                <h2><span>$150/Month</span></h2>
+                <ul>
+                    <li>Smart GYM</li>
+                    <li>At Home Workout</li>
+                </ul>
+                <a href="#">
+                    Join Now
+                    <i class='bx bx-arrow-right'></i> 
+                </a>
+            </div>
+            <div class="box">
+                <h3>PREMIUM</h3>
+                <h2><span>$300/Month</span></h2>
+                <ul>
+                    <li>Private Class</li>
+                    <li>Smart Workout Plan</li>
+                    <li>Pro Gym</li>
+                    <li>Personal Training</li>
+                    <li>At Home Workout</li>
+                </ul>
+                <a href="#">
+                    Join Now
+                    <i class='bx bx-arrow-right'></i> 
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- review section-->
+    <section class="reviwe" id="reviwe">
+        <h2 class="heading">Client<span>Reviews</span></h2>
+        <div class="wrapper">
+            <div class="reviwe-item">
+                <img src="imagegym/mh.jpg" alt="">
+                <h2>Mohammed Al Hussain</h2>
+                <div class="reating">
+                    <i class='bx bxs-star'></i> 
+                    <i class='bx bxs-star'></i> 
+                    <i class='bx bxs-star'></i> 
+                    <i class='bx bxs-star'></i> 
+                    <i class='bx bxs-star'></i> 
+                </div>
+                <p>Training at the sports club provides me with a motivating environment to maintain my health and enjoy a variety of fitness programs with professional trainers who care about my progress.</p>
+            </div>
+            <div class="reviwe-item">
+                <img src="imagegym/rem.jpg.jpg" alt="">
+                <h2>Alaa Fitness</h2>
+                <div class="reating">
+                    <i class='bx bxs-star'></i> 
+                    <i class='bx bxs-star'></i> 
+                    <i class='bx bxs-star'></i> 
+                    <i class='bx bxs-star'></i>
+                    <i class='bx bxs-star'></i> 
+                </div>
+                <p>My favorite place! The trainers are amazing and the facilities are top-notch.</p>
+            </div>
+            <div class="reviwe-item">
+                <img src="imagegym/user.jpg.jpg" alt="">
+                <h2>Nour Nasser</h2>
+                <div class="reating">
+                    <i class='bx bxs-star'></i> 
+                    <i class='bx bxs-star'></i> 
+                    <i class='bx bxs-star'></i> 
+                    <i class='bx bxs-star'></i> 
+                    <i class='bx bxs-star'></i> 
+                </div>
+                <p>The club offers me excellent opportunities to exercise with high quality in an encouraging atmosphere and a professional staff.</p>
+            </div>
+        </div>
+    </section>
+
+    <!--footer section-->
+    <footer class="footer">
+        <div class="socail">
+            <a href="#"><i class='bx bxl-facebook'></i></a>
+            <a href="#"><i class='bx bxl-instagram'></i></a>
+            <a href="#"><i class='bx bxl-linkedin'></i></a>
+        </div>
+        <p class="copyright">
+            &copy; Eagle Gym 2025 - All Rights Reserved
+        </p>
+    </footer>
+
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+        
+        // Animation for review items
+        gsap.from(".reviwe-item", {
+            scrollTrigger: {
+                trigger: ".reviwe",
+                start: "top 80%",
+                toggleActions: "play none none none",
+            },
+            y: 50,
+            opacity: 0,
+            duration: 1,
+            stagger: 0.3,
+            ease: "power3.out",
+        });
+
+        // Animation for coach cards
+        gsap.from(".coach-card", {
+            scrollTrigger: {
+                trigger: ".coaches",
+                start: "top 80%",
+                toggleActions: "play none none none",
+            },
+            y: 50,
+            opacity: 0,
+            duration: 1,
+            stagger: 0.2,
+            ease: "power3.out",
+        });
+        
+        // Star animation
+        const stars = document.querySelectorAll(".reating i");
+        gsap.to(stars, {
+            duration: 1.5,
+            repeat: -1,
+            yoyo: true,
+            ease: "power1.inOut",
+            stagger: 0.2,
+            color: "#FFD700", 
+            boxShadow: "0 0 10px #FFD700",
+        });
+    </script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
